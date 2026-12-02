@@ -67,29 +67,5 @@
     ],
     "img": "https://pudding.cool/common/assets/thumbnails/screenshots/2026_11_pi.jpg",
     "medium": "Pudding"
-  },
-  {
-    "id": "ay9MUXp1e0",
-    "headline": "Lessons from a tragedy\n",
-    "url": "https://multimedia.scmp.com/infographics/news/hong-kong/article/3372592/taipo_summary/",
-    "label": "https://www.scmp.com/hong_kong/",
-    "date": "2026-10-31T00:00:00.000Z",
-    "description": "A judge-led inquiry into Hong Kong’s deadliest fire in decades has delivered a scathing report condemning the main renovation contractor and project consultant, while also criticising four government bodies for systemic oversight failures. Here is a look at some of the key findings.\n",
-    "credits": [
-      {
-        "name": "Davies Christian Surya",
-        "slug": "davies-christian-surya"
-      },
-      {
-        "name": "Rocio Marquez",
-        "slug": "rocio-marquez"
-      },
-      {
-        "name": "maria",
-        "slug": "maria"
-      }
-    ],
-    "img": "https://multimedia.scmp.com/infographics/news/hong-kong/article/3372592/taipo_summary/images/cover-arcade.png",
-    "medium": "SCMP"
   }
 ]

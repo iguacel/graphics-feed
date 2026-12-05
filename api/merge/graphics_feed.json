@@ -45,27 +45,5 @@
     ],
     "img": "https://pudding.cool/common/assets/thumbnails/screenshots/2026_11_wnba-politics.jpg",
     "medium": "Pudding"
-  },
-  {
-    "id": "2026_11_pi",
-    "headline": "The Afterlife of Pi",
-    "description": "No description available",
-    "url": "https://pudding.cool/2026/11/pi/",
-    "date": "2026-11-05T00:00:00.000Z",
-    "keywords": [
-      "math",
-      "pi",
-      "random",
-      "walk",
-      "shanks"
-    ],
-    "credits": [
-      {
-        "name": "Russell Samora",
-        "slug": "russell-samora"
-      }
-    ],
-    "img": "https://pudding.cool/common/assets/thumbnails/screenshots/2026_11_pi.jpg",
-    "medium": "Pudding"
   }
 ]

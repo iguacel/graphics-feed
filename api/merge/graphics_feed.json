@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026_12_santa",
+    "headline": "An analysis of 52,109 letters to Santa",
+    "description": "No description available",
+    "url": "https://pudding.cool/2026/12/santa/",
+    "date": "2026-12-07T00:00:00.000Z",
+    "keywords": [
+      "north pole",
+      "christmas",
+      "letter",
+      "writing",
+      "gift",
+      "present",
+      "kid",
+      "child"
+    ],
+    "credits": [
+      {
+        "name": "Russell Samora",
+        "slug": "russell-samora"
+      },
+      {
+        "name": "Shelly Tan",
+        "slug": "shelly-tan"
+      }
+    ],
+    "img": "https://pudding.cool/common/assets/thumbnails/screenshots/2026_12_santa.jpg",
+    "medium": "Pudding"
+  },
+  {
     "id": "zwKYmuI1if",
     "headline": "Stories of love, loss and courage of the Tai Po fire victims",
     "url": "https://multimedia.scmp.com/infographics/news/hong-kong/article/3375275/tai-po-fire-memorial/",

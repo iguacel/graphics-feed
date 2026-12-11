@@ -1,5 +1,21 @@
 [
   {
+    "id": "ueQpMdogfR",
+    "headline": "The great wall of Jakarta",
+    "url": "https://multimedia.scmp.com/infographics/news/asia/article/3377164/jakarta_great_wall/",
+    "label": "https://www.scmp.com/world/",
+    "date": "2026-12-10T00:00:00.000Z",
+    "description": "More than 1.8 million North Jakarta residents live on the front lines of a sinking city. Explore Indonesia’s multibillion-dollar plan to hold back the sea in infographics.",
+    "credits": [
+      {
+        "name": "Davies Christian Surya",
+        "slug": "davies-christian-surya"
+      }
+    ],
+    "img": "https://multimedia.scmp.com/infographics/news/world/article/3372720/jakarta_great_wall/assets/images/cover-arcade.jpg",
+    "medium": "SCMP"
+  },
+  {
     "id": "2026_12_santa",
     "headline": "An analysis of 52,109 letters to Santa",
     "description": "No description available",

@@ -1,5 +1,209 @@
 [
   {
+    "id": "TQ8Z88VTTCZV00",
+    "headline": "How the US Made a Mess of the Epstein Files Redactions",
+    "url": "https://www.bloomberg.com/graphics/2026-jeffrey-epstein-files-redactions/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-18T15:33:44.901Z",
+    "description": "Congress overrode Donald Trump’s veto of a bill that could force the release of more documents. Everyone from victims to billionaires have been pressing the Justice Department to protect their privacy.",
+    "credits": [
+      {
+        "name": "Christopher Cannon",
+        "slug": "christopher-cannon"
+      },
+      {
+        "name": "Ava Benny-Morrison",
+        "slug": "ava-benny-morrison"
+      },
+      {
+        "name": "Jason Leopold",
+        "slug": "jason-leopold"
+      },
+      {
+        "name": "Surya Mattu",
+        "slug": "surya-mattu"
+      },
+      {
+        "name": "Jeff Kao",
+        "slug": "jeff-kao"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iCgu.Hd1Zbt0/v0/-1x-1.webp",
+    "medium": "Bloomberg"
+  },
+  {
+    "id": "TQ8ST9VTTCZO00",
+    "headline": "The $100 Million Homes on Miami’s Sinking Waterfront",
+    "url": "https://www.bloomberg.com/graphics/2026-miami-waterfront-mansions/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-18T13:15:09.414Z",
+    "description": "Ultra-rich Americans fleeing the threat of higher taxes are building waterfront fortresses in a city where streets already flood on sunny days.",
+    "credits": [
+      {
+        "name": "Sophie Alexander",
+        "slug": "sophie-alexander"
+      },
+      {
+        "name": "Marie Patino",
+        "slug": "marie-patino"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iLeq_I97wti0/v0/-1x-1.webp",
+    "medium": "Bloomberg"
+  },
+  {
+    "id": "TQ85WOKIP3J100",
+    "headline": "In Finland’s Far North, Every Global Crisis Takes Another Piece of Land",
+    "url": "https://www.bloomberg.com/graphics/2026-finland-lapland-mining/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-18T05:00:24.901Z",
+    "description": "Hydroelectric dams, wind farms and mines have reshaped Finnish Lapland. Europe’s push for strategic independence is putting even its most protected landscapes in play.",
+    "credits": [
+      {
+        "name": "Peter Guest",
+        "slug": "peter-guest"
+      },
+      {
+        "name": "Julia Janicki",
+        "slug": "julia-janicki"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipzG4Xn_fOHs/v0/-1x-1.webp",
+    "medium": "Bloomberg"
+  },
+  {
+    "id": "TQ5RSWKIP3J600",
+    "headline": "ChatGPT’s Questions Draw Out Sensitive Information That It Saves",
+    "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-16T22:00:32.529Z",
+    "description": "OpenAI had said the chatbot would avoid saving sensitive details. It recorded them for more than a third of users in an analysis.",
+    "credits": [
+      {
+        "name": "Leon Yin",
+        "slug": "leon-yin"
+      },
+      {
+        "name": "Davey Alba",
+        "slug": "davey-alba"
+      },
+      {
+        "name": "Raeedah Wahid",
+        "slug": "raeedah-wahid"
+      },
+      {
+        "name": "Peter Champelli",
+        "slug": "peter-champelli"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iCoM2PXPW2Uo/v0/-1x-1.webp",
+    "medium": "Bloomberg"
+  },
+  {
+    "id": "TQ57Z3R24U9I00",
+    "headline": "‘All Roads Lead to Lutnick’ as Senate Probes Nvidia Scandal",
+    "url": "https://www.bloomberg.com/graphics/2026-lutnicks-nvidia-key-events/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-16T14:52:15.744Z",
+    "description": "Nvidia CEO Jensen Huang said his closest contact in the Trump administration — aside from the president himself — was Howard Lutnick. On Thursday, senators will press the Commerce Secretary on how tight those ties were.",
+    "credits": [
+      {
+        "name": "Maggie Eastland",
+        "slug": "maggie-eastland"
+      },
+      {
+        "name": "Alicia Diaz",
+        "slug": "alicia-diaz"
+      },
+      {
+        "name": "Adrienne Tong",
+        "slug": "adrienne-tong"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iW_FuyRvmP6Q/v0/-1x-1.webp",
+    "medium": "Bloomberg"
+  },
+  {
+    "id": "TQ2OO8KGZAJ600",
+    "headline": "The 27 Best Places in the World to Visit in 2027",
+    "url": "https://www.bloomberg.com/graphics/best-places-to-travel-2027-guide/?srnd=phx-graphics-v2",
+    "label": "https://www.bloomberg.com/graphics/",
+    "date": "2026-12-15T06:00:08.321Z",
+    "description": "Expertly vetted destinations to satisfy any travel appetite, from Uzbekistan to Umbria to trekking in Uluṟu",
+    "credits": [
+      {
+        "name": "Dan Murtaugh",
+        "slug": "dan-murtaugh"
+      },
+      {
+        "name": "Kate Krader",
+        "slug": "kate-krader"
+      },
+      {
+        "name": "Flavia Rotondi",
+        "slug": "flavia-rotondi"
+      },
+      {
+        "name": "Lindsey Tramuta",
+        "slug": "lindsey-tramuta"
+      },
+      {
+        "name": "Patrick Gillespie",
+        "slug": "patrick-gillespie"
+      },
+      {
+        "name": "Brandon Presser",
+        "slug": "brandon-presser"
+      },
+      {
+        "name": "Feargus O'Sullivan",
+        "slug": "feargus-o'sullivan"
+      },
+      {
+        "name": "Ainhoa Goyeneche",
+        "slug": "ainhoa-goyeneche"
+      },
+      {
+        "name": "Thu-Huong Ha",
+        "slug": "thu-huong-ha"
+      },
+      {
+        "name": "David Dudley",
+        "slug": "david-dudley"
+      },
+      {
+        "name": "Brittany Chang",
+        "slug": "brittany-chang"
+      },
+      {
+        "name": "Candido Mendes",
+        "slug": "candido-mendes"
+      },
+      {
+        "name": "Irina Vilcu",
+        "slug": "irina-vilcu"
+      },
+      {
+        "name": "Chris Schalkx",
+        "slug": "chris-schalkx"
+      },
+      {
+        "name": "Helen Nyambura",
+        "slug": "helen-nyambura"
+      },
+      {
+        "name": "Andrea Navarro",
+        "slug": "andrea-navarro"
+      },
+      {
+        "name": "Jen Murphy",
+        "slug": "jen-murphy"
+      }
+    ],
+    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihRKJDTlDywU/v1/-999x-999.gif",
+    "medium": "Bloomberg"
+  },
+  {
     "id": "ueQpMdogfR",
     "headline": "The great wall of Jakarta",
     "url": "https://multimedia.scmp.com/infographics/news/asia/article/3377164/jakarta_great_wall/",
@@ -182,17 +386,6 @@
       }
     ],
     "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i3bZQjHwORvA/v3/-1x-1.webp",
-    "medium": "Bloomberg"
-  },
-  {
-    "id": "TOPX43KIJH8H00",
-    "headline": "AI Threatens to Make China’s Jobs Slump Much Worse",
-    "url": "https://www.bloomberg.com/graphics/2026-china-ai-jobs-slump/?srnd=phx-graphics-v2",
-    "label": "https://www.bloomberg.com/graphics/",
-    "date": "2026-11-18T22:00:03.038Z",
-    "description": "A Bloomberg analysis finds a double-digit decline in hiring for jobs most exposed to the technology.",
-    "credits": [],
-    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ioi9zH5j8llU/v0/-1x-1.webp",
     "medium": "Bloomberg"
   }
 ]

@@ -299,41 +299,5 @@
     ],
     "img": "https://pudding.cool/common/assets/thumbnails/screenshots/2026_12_santa.jpg",
     "medium": "Pudding"
-  },
-  {
-    "id": "TP9815T3BZLZ00",
-    "headline": "Xi's Unification Ambitions Dealt a Setback by Taiwan Election",
-    "url": "https://www.bloomberg.com/graphics/2026-taiwan-local-election-results/?srnd=phx-graphics-v2",
-    "label": "https://www.bloomberg.com/graphics/",
-    "date": "2026-11-29T08:10:17.122Z",
-    "description": "Losses left the China-friendly opposition without an obvious 2028 contender, bolstering President Lai Ching-te.",
-    "credits": [
-      {
-        "name": "Silva Shih",
-        "slug": "silva-shih"
-      },
-      {
-        "name": "Yian Lee",
-        "slug": "yian-lee"
-      },
-      {
-        "name": "Christopher Udemans",
-        "slug": "christopher-udemans"
-      },
-      {
-        "name": "Spe Chen",
-        "slug": "spe-chen"
-      },
-      {
-        "name": "Rebecca Choong Wilkins",
-        "slug": "rebecca-choong-wilkins"
-      },
-      {
-        "name": "Jing Li",
-        "slug": "jing-li"
-      }
-    ],
-    "img": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihjMRzzwMyP4/v0/-1x-1.webp",
-    "medium": "Bloomberg"
   }
 ]
